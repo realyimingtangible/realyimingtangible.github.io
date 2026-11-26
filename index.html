@@ -955,7 +955,7 @@
 
                 <!-- Left side: Cat display and action buttons -->
                 <div id="catSection" style="flex: 0 1 auto; min-width: 300px; max-width: 450px; text-align: center; transition: all 0.5s ease;">
-                    <img id="catImage" src="life8.png" alt="Black Cat Cyber Pet" style="max-width: 400px; width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 20px;">
+                    <img id="catImage" src="/Desmond/desmond_christmas.png" alt="Black Cat Cyber Pet" style="max-width: 400px; width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 20px;">
 
                     <!-- Action buttons -->
                     <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 15px;">
@@ -1083,11 +1083,11 @@
                     patCount++;
 
                     if (!isHappy) {
-                        catImage.src = 'cat_happy.png';
+                        catImage.src = '/Desmond/happy_christmas.png';
                         patButton.textContent = 'Stop Patting';
                         isHappy = true;
                     } else {
-                        catImage.src = 'life8.png';
+                        catImage.src = '/Desmond/desmond_christmas.png';
                         patButton.textContent = 'Pat Desmond';
                         isHappy = false;
                     }
